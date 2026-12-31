@@ -1,0 +1,25 @@
+server/apiserver/argoserver_test.go
+  s_0c56bad89623c4::t_3ee70266f24f65 1-83
+go.mod
+  s_0c56bad89623c4::t_3382f99cc49256 119
+go.sum
+  s_0c56bad89623c4::t_81dac498eebcc9 465-466
+server/apiserver/argoserver.go
+  s_0c56bad89623c4::t_39b47a7bd250d4 372,383,387,425-449
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "71c1dcbc3fbf8ac2fa6fe6b299780e2595ee6947",
+  "prompts": {},
+  "sessions": {
+    "s_0c56bad89623c4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "161d7029-f32c-41b0-adb3-4fd547c97ac1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Zhenya Tikhonov <masontikhonov@gmail.com>"
+    }
+  }
+}
